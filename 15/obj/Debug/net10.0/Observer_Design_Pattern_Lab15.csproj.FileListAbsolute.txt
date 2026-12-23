@@ -1,0 +1,15 @@
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\bin\Debug\net10.0\Observer_Design_Pattern_Lab15.exe
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\bin\Debug\net10.0\Observer_Design_Pattern_Lab15.deps.json
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\bin\Debug\net10.0\Observer_Design_Pattern_Lab15.runtimeconfig.json
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\bin\Debug\net10.0\Observer_Design_Pattern_Lab15.dll
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\bin\Debug\net10.0\Observer_Design_Pattern_Lab15.pdb
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer_Design_Pattern_Lab15.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer_Design_Pattern_Lab15.AssemblyInfoInputs.cache
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer_Design_Pattern_Lab15.AssemblyInfo.cs
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer_Design_Pattern_Lab15.csproj.CoreCompileInputs.cache
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer_Design_Pattern_Lab15.dll
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\refint\Observer_Design_Pattern_Lab15.dll
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer_Design_Pattern_Lab15.pdb
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer_Design_Pattern_Lab15.genruntimeconfig.cache
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\ref\Observer_Design_Pattern_Lab15.dll
+C:\Users\i711th 16 512\source\repos\Observer_Design_Pattern_Lab15\Observer_Design_Pattern_Lab15\obj\Debug\net10.0\Observer.D02B8B49.Up2Date
